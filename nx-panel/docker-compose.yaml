@@ -17,9 +17,9 @@ version: "3.8"
 # starting fresh: the database is the one thing the panel cannot migrate itself.
 services:
   panel:
-    image: ghcr.io/nx-panel/panel:v0.4.0
+    image: ghcr.io/nx-panel/panel:v0.4.2
     restart: unless-stopped
-    container_name: nexora-panel
+    container_name: nx-panel
     environment:
       # Pins the address *inside* the container. The published mapping below is
       # what the host sees, so a port changed in the panel UI must not move it —
